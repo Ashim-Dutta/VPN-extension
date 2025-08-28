@@ -27,7 +27,7 @@ function App() {
   return (
    <>
    <Header />
-    <div className="flex items-center gap-4 justify-around w-full mt-10">
+    <div className="flex items-center gap-4 flex-col justify-around w-full mt-10">
      
 
      {/* Current IP */}
